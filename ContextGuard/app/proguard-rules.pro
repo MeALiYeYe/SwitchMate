@@ -1,0 +1,3 @@
+-keep class com.contextguard.HookEntry { *; }
+-keep class com.contextguard.core.** { *; }
+-keep class de.robv.android.xposed.** { *; }
